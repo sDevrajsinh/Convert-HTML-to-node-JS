@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Submit your information through our beautiful form interface">
+    <title>Form - Submit Your Details</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <!-- Animated Particles -->
+    <div class="particle" style="left: 15%; animation-delay: 0.5s;"></div>
+    <div class="particle" style="left: 25%; animation-delay: 2.5s;"></div>
+    <div class="particle" style="left: 35%; animation-delay: 4.5s;"></div>
+    <div class="particle" style="left: 45%; animation-delay: 1.5s;"></div>
+    <div class="particle" style="left: 55%; animation-delay: 3.5s;"></div>
+    <div class="particle" style="left: 65%; animation-delay: 5.5s;"></div>
+    <div class="particle" style="left: 75%; animation-delay: 2s;"></div>
+    <div class="particle" style="left: 85%; animation-delay: 4s;"></div>
+
+    <div class="container">
+        <h1>Submit Form ✨</h1>
+        <p>Share your details with us</p>
+        <form action="/submit" method="POST" class="form-box" id="contact-form">
+            <input type="text" name="name" id="user-name" placeholder="Enter your name" required aria-label="Name">
+            <input type="email" name="email" id="user-email" placeholder="Enter your email" required aria-label="Email">
+            <button type="submit" class="btn" id="submit-btn">Submit →</button>
+        </form>
+        <a href="/" class="back-link" id="back-home">← Back Home</a>
+    </div>
+</body>
+
+</html>
